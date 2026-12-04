@@ -1,0 +1,21 @@
+{
+    "name": "HDC2080-arduino",
+    "version": "0.0.1",
+    "description": "HDC2080 library",
+    "keywords": ["HDC2080", "esp32"],
+    "authors": [
+        {
+            "name": "Blain Victor",
+            "email": "victor.blain2006@gmail.com",
+            "url": "https://vblain.fr",
+            "maintainer": true
+        }
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/CornetPrisme/HDC2080-arduino.git"
+    },
+    "frameworks": ["arduino"],
+    "platforms": ["espressif32"]
+}
+
